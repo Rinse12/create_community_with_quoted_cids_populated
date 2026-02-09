@@ -181,7 +181,7 @@ async function addMultiQuoteReplies({ plebbit, subplebbitAddress, postCid, comme
             subplebbitAddress,
             parentCid: postCid, // Reply to post
             postCid,
-            content: `${getRandomMultiQuoteResponse()} - Quoting siblings`,
+            content: `${getRandomMultiQuoteResponse()} - Quoting siblings. This comment has quotedCids defined on it, quoted comment IPFS cids: [${quotedCids.join(", ")}]`,
             quotedCids
         });
         multiQuoteReplies.push({ cid: reply.cid, quotedCids, scenario: "siblings" });
@@ -201,7 +201,7 @@ async function addMultiQuoteReplies({ plebbit, subplebbitAddress, postCid, comme
                 subplebbitAddress,
                 parentCid: deepComment.parentCid,
                 postCid,
-                content: `${getRandomMultiQuoteResponse()} - Quoting different depths`,
+                content: `${getRandomMultiQuoteResponse()} - Quoting different depths. This comment has quotedCids defined on it, quoted comment IPFS cids: [${quotedCids.join(", ")}]`,
                 quotedCids
             });
             multiQuoteReplies.push({ cid: reply.cid, quotedCids, scenario: "different-depths" });
@@ -219,7 +219,7 @@ async function addMultiQuoteReplies({ plebbit, subplebbitAddress, postCid, comme
             subplebbitAddress,
             parentCid: postCid,
             postCid,
-            content: `${getRandomMultiQuoteResponse()} - Quoting extremes`,
+            content: `${getRandomMultiQuoteResponse()} - Quoting extremes. This comment has quotedCids defined on it, quoted comment IPFS cids: [${quotedCids.join(", ")}]`,
             quotedCids
         });
         multiQuoteReplies.push({ cid: reply.cid, quotedCids, scenario: "extremes" });
@@ -234,7 +234,7 @@ async function addMultiQuoteReplies({ plebbit, subplebbitAddress, postCid, comme
             subplebbitAddress,
             parentCid: comments[0].parentCid,
             postCid,
-            content: `${getRandomMultiQuoteResponse()} - Heavy quoting`,
+            content: `${getRandomMultiQuoteResponse()} - Heavy quoting. This comment has quotedCids defined on it, quoted comment IPFS cids: [${quotedCids.join(", ")}]`,
             quotedCids
         });
         multiQuoteReplies.push({ cid: reply.cid, quotedCids, scenario: "heavy" });
