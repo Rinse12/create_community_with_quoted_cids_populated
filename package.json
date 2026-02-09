@@ -1,0 +1,16 @@
+{
+    "name": "create-community-with-quoted-cids-populated",
+    "version": "1.0.0",
+    "description": "Script to create a community and populate it with comments demonstrating quotedCids feature",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "start": "node index.mjs"
+    },
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "dependencies": {
+        "@plebbit/plebbit-js": "https://github.com/plebbit/plebbit-js#master"
+    }
+}
